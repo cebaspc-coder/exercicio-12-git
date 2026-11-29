@@ -22,6 +22,9 @@ Enquanto o `git merge` é apenas o comando técnico que une históricos de *comm
 
 ## 2.	PR na prática. Crie uma branch, envie-a ao GitHub e abra um PR com título e descrição seguindo a estrutura "o quê / por quê / como testar". Envie o link do PR.
 
+* **Branch criada:** `docs/adiciona-exercicio-12`
+* **Título do PR:** `docs: adiciona resolucao do Exercicio 12 (Pull Requests e Code Review)`
+* **Link do PR:** https://github.com/cebaspc-coder/exercicio-12-git/pull/1
 
 
 ## 3.	Review. Peça a um colega (ou use outra conta) para revisar seu PR, ou revise o de alguém. Faça pelo menos um comentário em linha e uma sugestão. Descreva a experiência.
